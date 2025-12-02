@@ -1,0 +1,42 @@
+html {
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+}
+h1,h2,h3,h4,h5, a, p, label, li {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+}
+* body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header{
+   
+}
+.container{
+   
+    margin: 30px;
+    padding: 10px;
+    display: grid;
+   
+    grid-template-areas: 
+    "Search avion cart avatar";}
+    .Search {grid-area: Search;}
+    .avion {grid-area: avion;}
+    .cart {grid-area: cart;}
+    .avatar {grid-area: avatar;}
+.box{
+    margin: 10px;
+    padding: 10px;
+    background-color: #2A254B;
+    width: 1706px;
+    height: 778px;
+}
+.ctul{
+    display: flex;
+    justify-content: flex-end;
+}
